@@ -1,0 +1,15 @@
+EXPLEO ENGINEERING & QA SYSTEM SPECIFICATION (DOC-2026-V1)
+
+Section 1: Authentication & Session Security
+- All user passwords must be at least 12 characters long and include one uppercase letter, one number, and one symbol.
+- Users are locked out for 15 minutes after 5 failed login attempts.
+- Inactive user sessions must automatically time out after 30 minutes.
+
+Section 2: Automated Testing & Release Rules
+- Every code change must pass 100% of automated unit tests and end-to-end Playwright UI tests before merging.
+- API response times must remain under 200 milliseconds under normal load.
+- Critical bugs (Severity 1) must be resolved within 4 hours of detection.
+
+Section 3: Vehicle Telemetry & Sensor Logging
+- Battery pack temperature sensors must sample data every 500 milliseconds.
+- If battery temperature exceeds 55 degrees Celsius, the system must trigger an immediate thermal warning alert.
